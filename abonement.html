@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <title>Перевірка абонемента | UPGRADE Circus Studio</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#14161c">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/abonement.css">
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html">← На сайт студії</a>
+        <a href="en/abonement.html" lang="en" hreflang="en">English</a>
+      </nav>
+      <a href="index.html"><img src="images/logo-full-light.svg" width="210" height="138" alt="UPGRADE Circus Studio"></a>
+    </header>
+    <main>
+      <form class="card" id="abo-form">
+        <h1>Перевірка абонемента</h1>
+        <label for="abo-name">Введіть прізвище та ім'я дитини, як у журналі</label>
+        <div class="row">
+          <input id="abo-name" type="text" placeholder="Іванов Максим" autocomplete="off" autocapitalize="words" spellcheck="false">
+          <button id="abo-submit" type="submit">Перевірити</button>
+        </div>
+        <p class="abo-message" id="abo-message" role="alert"></p>
+      </form>
+      <div id="abo-result" aria-live="polite"></div>
+    </main>
+    <footer>Питання щодо оплати: <a href="tel:+380960066814">+38 (096) 006-68-14</a></footer>
+    <script src="js/abonement.js"></script>
+  </body>
+</html>

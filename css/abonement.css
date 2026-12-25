@@ -1,0 +1,43 @@
+/* Сторінка «Абонемент» */
+:root { --ink:#14161c; --text:#2b2f3a; --muted:#5d6372; --line:#dfe3ea; --blue:#0b7fa3; --yellow:#f7cc3c;
+        --ok:#17734a; --ok-bg:#e6f5ed; --soon:#7a5200; --soon-bg:#fff4d1; --pay:#b3261e; --pay-bg:#fdeae8; }
+* { box-sizing: border-box; }
+body { margin:0; min-height:100vh; background:#eef1f6; color:var(--text);
+       font:500 16px/1.5 Montserrat, "Segoe UI", Roboto, Arial, sans-serif; }
+header { background:var(--ink); text-align:center; padding:0 16px 88px; }
+nav { display:flex; justify-content:space-between; max-width:1100px; margin:0 auto; }
+nav a { padding:14px 4px; color:#fff; font-size:15px; font-weight:600; text-decoration:none; }
+nav a:hover { color:var(--yellow); }
+nav a:focus-visible { outline:3px solid var(--yellow); outline-offset:-4px; }
+header img { width:min(210px, 52vw); height:auto; display:block; margin:0 auto; }
+main { width:min(620px, 100% - 32px); margin:-64px auto 40px; }
+.card, .abo-card { background:#fff; border-radius:16px; padding:clamp(20px, 5vw, 32px); box-shadow:0 8px 24px rgba(20,22,28,.10); }
+.abo-card { margin-top:16px; }
+h1 { margin:0 0 6px; font-size:clamp(22px, 5.6vw, 28px); line-height:1.2; color:var(--ink); }
+h3 { margin:0; font-size:20px; line-height:1.3; color:var(--ink); overflow-wrap:anywhere; }
+p { margin:0; }
+label { display:block; margin-bottom:16px; color:var(--muted); }
+.row { display:flex; gap:10px; }
+input { flex:1; min-width:0; height:52px; padding:0 16px; font:inherit; color:var(--ink);
+        border:2px solid #aab1c0; border-radius:10px; background:#fff; }
+button { height:52px; padding:0 24px; font:inherit; font-weight:700; color:var(--ink);
+         background:var(--yellow); border:0; border-radius:10px; cursor:pointer; }
+button:hover { background:#ffd95a; }
+button:disabled { opacity:.6; cursor:default; }
+input:focus-visible, button:focus-visible { outline:3px solid var(--blue); outline-offset:2px; }
+.abo-message { margin-top:14px; color:var(--pay); }
+.abo-message:empty { display:none; }
+.abo-status { margin:16px 0; padding:16px 18px; border-radius:12px; }
+.abo-status strong { display:block; font-size:19px; line-height:1.3; font-weight:700; }
+.abo-status.ok { background:var(--ok-bg); color:var(--ok); }
+.abo-status.soon { background:var(--soon-bg); color:var(--soon); }
+.abo-status.pay { background:var(--pay-bg); color:var(--pay); }
+dl { margin:0; display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:10px; }
+dl div { padding:14px 16px; border:1px solid var(--line); border-radius:12px; }
+dt { font-size:14px; color:var(--muted); }
+dd { margin:4px 0 0; font-size:18px; font-weight:700; color:var(--ink); }
+dd.empty { font-size:16px; font-weight:500; color:var(--muted); }
+footer { text-align:center; padding:0 16px 32px; color:var(--muted); font-size:15px; }
+footer a { color:var(--blue); font-weight:600; white-space:nowrap; }
+@media (max-width:480px) { .row { flex-direction:column; } input { flex:none; width:100%; } button { width:100%; }
+  dl { grid-template-columns:1fr; } dl div { display:flex; justify-content:space-between; align-items:baseline; gap:12px; } dd { margin:0; text-align:right; } }
